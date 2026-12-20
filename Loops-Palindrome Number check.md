@@ -29,7 +29,7 @@ if rev == num:
     print("Palindrome")
 else:
     print("Not a palindrome")
-    ```
+```
 ## Output
 <img width="1376" height="462" alt="Screenshot 2026-12-20 190142" src="https://github.com/user-attachments/assets/2044047e-7150-49b6-ae62-d2fafb14da67" /> 
 
