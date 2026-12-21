@@ -19,7 +19,7 @@ print(f(a, b))
 ```
 
 ## Output
-<img width="1422" height="452" alt="Screenshot 2026-12-20 185348" src="https://github.com/user-attachments/assets/81e8b0c4-a9fb-45b3-81cf-66736635a70c" /> 
+<img width="635" height="480" alt="image" src="https://github.com/user-attachments/assets/1792388e-ad2b-4f03-8935-7bb2a9c8b8e6" /> 
 
 
 ## Result
