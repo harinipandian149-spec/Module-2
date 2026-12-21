@@ -40,6 +40,7 @@ for i in range(1, rows+1):
             coef = coef * (i - j)//j
         print(coef, end = " ")
     print()
+```
 
 ## Sample Output
 <img width="758" height="733" alt="image" src="https://github.com/user-attachments/assets/50a5963f-52b7-4e21-b05b-ed5e819f2c1b" /> 
