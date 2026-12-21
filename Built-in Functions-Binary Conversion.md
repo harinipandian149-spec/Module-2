@@ -18,7 +18,7 @@ print(bin(a))
 
 
 ## Output
-<img width="1422" height="352" alt="Screenshot 2026-12-20 184714" src="https://github.com/user-attachments/assets/13b4e922-dda7-4757-82b8-1f53777f7465" /> 
+<img width="458" height="381" alt="image" src="https://github.com/user-attachments/assets/10aab803-e95c-41e8-a2d6-eceabdc6b04a" /> 
 
 
 ## Result
