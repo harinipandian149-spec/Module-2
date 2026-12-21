@@ -22,7 +22,7 @@ result(a, b)
 ```
 
 ## Output
-<img width="1402" height="402" alt="Screenshot 2026-12-20 185030" src="https://github.com/user-attachments/assets/fc7db646-a738-4ccd-a4e1-dd5fd07f74d4" /> 
+<img width="805" height="408" alt="image" src="https://github.com/user-attachments/assets/e532d1ea-e387-4e76-914a-a4ace78a4637" />
 
 
 ## Result
