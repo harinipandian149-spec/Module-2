@@ -31,7 +31,7 @@ else:
     print("Not a palindrome")
 ```
 ## Output
-<img width="1376" height="462" alt="Screenshot 2026-12-20 190142" src="https://github.com/user-attachments/assets/2044047e-7150-49b6-ae62-d2fafb14da67" /> 
+<img width="1142" height="302" alt="image" src="https://github.com/user-attachments/assets/3d237a2a-c8f0-4c7f-980f-ef6a21afa766" /> 
 
 
 ## Result
