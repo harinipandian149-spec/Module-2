@@ -27,24 +27,23 @@ To write a Python program that generates **Pascal's Triangle** using numbers. Th
 ---
 
 ## 🧪 Program
-```
-rows = int(input())
+```rows = int(input())
+coef = 1
 
-for n in range(rows):
-    # Add spaces to center the row
-    print(" " * (rows - n - 1), end="")
-
-    # Calculate and print each value in the row
-    value = 1
-    for k in range(n + 1):
-        print(value, end=" ")
-        value = value * (n - k) // (k + 1)
-
+for i in range(1, rows+1):
+    for space in range(1, rows-i+1):
+        print(" ",end="")
+    for j in range(0, i):
+        if j==0 or i==0:
+            coef = 1
+        else:
+            coef = coef * (i - j)//j
+        print(coef, end = " ")
     print()
-```
 
 ## Sample Output
-<img width="1857" height="622" alt="Screenshot 2026-12-20 185748" src="https://github.com/user-attachments/assets/d8489b8e-9e15-47ab-add6-a09b7bafd102" />
+<img width="758" height="733" alt="image" src="https://github.com/user-attachments/assets/50a5963f-52b7-4e21-b05b-ed5e819f2c1b" /> 
+
 
 
 
